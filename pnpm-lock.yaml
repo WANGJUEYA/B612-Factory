@@ -63,8 +63,8 @@ importers:
         specifier: ^1.0.0
         version: 1.0.0
       hexo-theme-landscape:
-        specifier: ^0.0.3
-        version: 0.0.3
+        specifier: ^1.1.0
+        version: 1.1.0
       hexo-wordcount:
         specifier: ^6.0.1
         version: 6.0.1
@@ -616,8 +616,8 @@ packages:
   hexo-tag-mermaid@1.0.0:
     resolution: {integrity: sha512-eLiPMokdhXga6UJS0Tkd19DUZnRwg2P0Gvd9tPT65ew5g1gsjdPD9hyDtGit2xTBdci7dvXpuJxWYCTxkTVeuA==}
 
-  hexo-theme-landscape@0.0.3:
-    resolution: {integrity: sha512-b0Di+TUVs4ESrNX4ULEh9uQmADpO6kr10rIJ2OGZM8suNQNFKdxn+vJUjnLfKkCPJAfVmS7/S83KCNYe4tpoNw==}
+  hexo-theme-landscape@1.1.0:
+    resolution: {integrity: sha512-nszjixBEiEDZjf7glAGbHg0nKGHZdUDwzFVVdRDeu4FeHfGcY5CZNl9sF4vSligjnD8IwFXpDfx5E+GRmNKvWg==}
 
   hexo-util@2.7.0:
     resolution: {integrity: sha512-hQM3h34nhDg0bSe/Tg1lnpODvNkz7h2u0+lZGzlKL0Oufp+5KCAEUX9wal7/xC7ax3/cwEn8IuoU75kNpZLpJQ==}
@@ -1972,7 +1972,7 @@ snapshots:
     dependencies:
       underscore: 1.13.8
 
-  hexo-theme-landscape@0.0.3: {}
+  hexo-theme-landscape@1.1.0: {}
 
   hexo-util@2.7.0:
     dependencies:
